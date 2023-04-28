@@ -20,6 +20,7 @@ facility | db host | instrument configuration on GitHub
 ---- | ---- | ----
 training | local files | https://github.com/BCDA-APS/bluesky_training/tree/main/bluesky
 1-BM | dbbluesky1 | https://github.com/APS-1BM-OPT
+1-ID HEXM | dbbluesky1 | https://github.com/APS-1ID-MPE/hexm-bluesky
 1-ID-E | dbbluesky1 | https://github.com/APS-1ID-MPE/ipython-s1id
 2-BM | -- | https://github.com/APS-2BM-MIC/ipython-user2bmb
 2-ID-D | dbbluesky2 | https://github.com/APS-2ID-Velociprobe/ipython-user2idd
