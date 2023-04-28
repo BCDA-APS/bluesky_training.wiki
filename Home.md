@@ -38,6 +38,8 @@ training | local files | https://github.com/BCDA-APS/bluesky_training/tree/main/
 16-ID lauetest | s100idapps (**) | 
 17-BM | dbbluesky2 |  https://github.com/APS-17BM-PXRD/ipython-17bmuser
 20-ID-B USAXS | dbbluesky1 | (*) https://github.com/APS-USAXS/usaxs-bluesky
+25-ID-C microprobe | dbbluesky2 | https://github.com/spc-group/ipython-s25idcuser
+25-ID-D Lerix| dbbluesky2 | https://github.com/spc-group/ipython-s25idduser
 29-ID-D | dbbluesky1 | https://github.com/APS-29ID-IEX/ipython-29id
 30-ID HERIX | dbbluesky1 | https://github.com/APS-30ID-IXN/ipython-ixs
 30-ID NRS| dbbluesky1 | 
