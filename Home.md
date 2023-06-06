@@ -1,12 +1,12 @@
 Welcome to the APS Bluesky Training wiki!
 
-## Beam line GitHub organizations
+## Beamline GitHub organizations
 
-  Use GitHub organizations to provide version control for beam line configurations.  
+  Use GitHub organizations to provide version control for beamline configurations.  
 
   ### Naming convention
   * create a GitHub *organization* with a name like this : `APS-SSS-GGG` 
-    * `SSS` : sector, beam line, and station (such as `32IDC`)
+    * `SSS` : sector, beamline, and station (such as `32IDC`)
     * `GGG` : operating group (such as `MIC` for the XSD/Microscopy group)
   * Within each organization, create a *repository* : `ipython-username`
     * `ipython` : the text `ipython`
@@ -49,11 +49,11 @@ training | local files | https://github.com/BCDA-APS/bluesky_training/tree/main/
 Deposition Lab| dbbluesky1 | (***) https://git.aps.anl.gov/opt/mds
 bcda | otz (also wow) | https://github.com/BCDA-APS/use_bluesky
 
-* (*) naming variant since this instrument has moved to several beam lines
+* (*) naming variant since this instrument has moved to several beamlines
 * (**) needs to migrate to one of the dbblueskyN servers
 * (***) private server
 
-### NSLS-II beam line ipython configurations
+### NSLS-II beamline ipython configurations
 
 beamline | ipython repo | docs
 -------- | ------------ | ----
