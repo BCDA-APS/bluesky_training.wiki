@@ -187,7 +187,7 @@ You can view the HDF5 file using [`nexpy`](https://nexpy.github.io/nexpy/).
 
 The `adsimdet` device simulates a monochrome 1k x 1k image detector
 using EPICS
-[ADSimDetector](https://github.com/areaDetector/ADSimDetector).  It is preconfigured for use with Bluesky data collection and to write the images to NeXus/HDF5 files.  The files are located in a date-stamped subdirectory of `/tmp/docker_ioc/iocadN/tmp` (where `N` is the number of the IOC in your workstation).
+[ADSimDetector](https://github.com/areaDetector/ADSimDetector).  It is preconfigured for use with Bluesky data collection and to write the images to NeXus/HDF5 files.  The files are located in a date-stamped subdirectory of `/tmp/docker_ioc/iocadN/tmp/adsimdet/YYYY/MM/DD/` (where `N` is the number of the IOC in your workstation).
 
 The simulation provides a 2-D peak on the area detector.  The position and intensity of the peak is dithered randomly using EPICS software running in the background.
 
