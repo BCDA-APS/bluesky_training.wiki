@@ -4,11 +4,12 @@
 
 Starting page: [APS Bluesky Training](https://bcda-aps.github.io/bluesky_training/)
 
-- [Introduction](#Introduction)
-- [Start working with Bluesky](#Start-working-with-Bluesky)
-- [1-D scan](#1-D-scan)
-- [Data files](#Data-files)
-- [2-D area detector](#2-D-area-detector)
+- [Introduction](#introduction)
+- [Start working with Bluesky](#start-working-with-bluesky)
+- [Hello, World!](#hello-world)
+- [1-D scan](#1-d-scan)
+- [Data files](#data-files)
+- [2-D area detector](#2-d-area-detector)
 
 ## Introduction
 
