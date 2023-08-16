@@ -114,6 +114,9 @@ Find that peak.  This command moves `m1` from -2 to 2 in 11 points (10 steps) an
 RE(bp.scan([noisy], m1, -2, 2, 11))
 ```
 
+`bp.scan()` is one of the standard [pre-assembled bluesky plans](https://blueskyproject.io/bluesky/plans.html#summary).
+Your instrument might have a custom `lup()` (lineup) plan.  If you have it, try that instead.  If `lup()` detects a peak, the positioner is moved to the centroid after the scan.
+
 Find the `m1` position where the `noisy` detector is its maximum and move to that position:
 
 ```py
