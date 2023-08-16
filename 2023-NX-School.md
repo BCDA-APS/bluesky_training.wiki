@@ -4,13 +4,16 @@
 
 Starting page: [APS Bluesky Training](https://bcda-aps.github.io/bluesky_training/)
 
-
 - [Introduction](#introduction)
 - [Start working with Bluesky](#start-working-with-bluesky)
 - [Hello, World!](#hello-world)
 - [1-D scan](#1-d-scan)
 - [Data files](#data-files)
 - [2-D area detector](#2-d-area-detector)
+
+## QR code
+
+<img src="https://github.com/BCDA-APS/bluesky_training/assets/2279984/e4947a8f-42c1-4e8e-95df-b88fdc78e7eb" width="200" />
 
 ## Introduction
 
@@ -244,7 +247,3 @@ Once data acquisition is over, only the `databroker` package is needed
 to access data from the catalog.  A notebook shows you [how to access
 data after the
 measurement](https://bcda-aps.github.io/bluesky_training/howto/_after_measurement.html).
-
-## QR code
-
-![image](https://github.com/BCDA-APS/bluesky_training/assets/2279984/e4947a8f-42c1-4e8e-95df-b88fdc78e7eb)
