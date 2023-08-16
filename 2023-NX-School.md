@@ -57,7 +57,8 @@ mkdir ~/YOUR_NAME
 cd ~/YOUR_NAME
 ```
 
-Your choice to use command or notebook.
+Your choice to use command or notebook.  I recommend a Jupyter notebook for a class since it creates
+a single document you can take away with you, complete with input, output, and graphs.
 
 ### IPython command-line
 
@@ -96,6 +97,32 @@ Run the simplest bluesky plan.  It tests that the infrastructure is working.
 RE(hello_world())
 ```
 
+Look at the data from the run:
+
+```py
+run = cat[-1]  # reference the last run in the databroker catalog
+dataset = run.primary.read()  # read the data from the primary stream
+dataset  # print an overview of the data
+```
+
+Look at the metadata from the run:
+
+```py
+run.metadata
+```
+
+Show the most recent runs in the databroker catalog:
+
+```py
+listruns()
+```
+
+Show the bluesky Python objects:
+
+```py
+listobjects()
+```
+
 ## 1-D scan
 
 [notebook](https://bcda-aps.github.io/bluesky_training/howto/_lineup_1d_peak.html)
@@ -115,7 +142,12 @@ RE(bp.scan([noisy], m1, -2, 2, 11))
 ```
 
 `bp.scan()` is one of the standard [pre-assembled bluesky plans](https://blueskyproject.io/bluesky/plans.html#summary).
-Your instrument might have a custom `lup()` (lineup) plan.  If you have it, try that instead.  If `lup()` detects a peak, the positioner is moved to the centroid after the scan.
+
+List the standard bluesky plans (provided by `bp`):
+
+```py
+listplans(bp)
+```
 
 Find the `m1` position where the `noisy` detector is its maximum and move to that position:
 
@@ -145,6 +177,8 @@ RE(bp.rel_scan([noisy], m1, -0.15, 0.15, 41))
 This
 [notebook](https://bcda-aps.github.io/bluesky_training/howto/_lineup_1d_peak.html)
 has more examples using `noisy` and `m1`.
+
+Your instrument has a custom `lup()` (lineup) plan.  You could try that instead.  If `lup()` detects a peak, the positioner is moved to the centroid after the scan.
 
 ### Plot and get statistics
 
