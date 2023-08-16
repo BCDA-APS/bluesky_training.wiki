@@ -98,6 +98,8 @@ RE(hello_world())
 
 ## 1-D scan
 
+[notebook](https://bcda-aps.github.io/bluesky_training/howto/_lineup_1d_peak.html)
+
 The simulated instrument has a special *detector* named `noisy` that
 changes in response to the position of motor `m1`. The simulation makes
 a pseudo-voigt peak positioned at random somewhere between:
