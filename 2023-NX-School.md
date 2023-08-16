@@ -183,6 +183,8 @@ You can view the HDF5 file using [`nexpy`](https://nexpy.github.io/nexpy/).
 
 ## 2-D Area Detector
 
+[notebook](https://bcda-aps.github.io/bluesky_training/howto/_locate_image_peak.html)
+
 The `adsimdet` device simulates a monochrome 1k x 1k image detector
 using EPICS
 [ADSimDetector](https://github.com/areaDetector/ADSimDetector).  It is preconfigured for use with Bluesky data collection and to write the images to NeXus/HDF5 files.  The files are located in a date-stamped subdirectory of `/tmp/docker_ioc/iocadN/tmp` (where `N` is the number of the IOC in your workstation).
