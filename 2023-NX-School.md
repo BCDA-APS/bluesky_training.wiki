@@ -4,6 +4,9 @@
 
 Starting page: [APS Bluesky Training](https://bcda-aps.github.io/bluesky_training/)
 
+![image](https://github.com/BCDA-APS/bluesky_training/assets/2279984/e4947a8f-42c1-4e8e-95df-b88fdc78e7eb)
+
+
 - [Introduction](#introduction)
 - [Start working with Bluesky](#start-working-with-bluesky)
 - [Hello, World!](#hello-world)
