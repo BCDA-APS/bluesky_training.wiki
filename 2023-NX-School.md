@@ -13,6 +13,9 @@ Starting page: [APS Bluesky Training](https://bcda-aps.github.io/bluesky_trainin
 
 ## Introduction
 
+- Presenters
+- Participants
+
 ### What is beamline control?
 
 Basics:
