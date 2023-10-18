@@ -1,6 +1,6 @@
 # X30: Beamline Control and Data Acquisition with Bluesky
 
-2023 NX School
+[2023 NX School](https://www.anl.gov/education/national-school-on-neutron-and-xray-scattering)
 
 Starting page: [APS Bluesky Training](https://bcda-aps.github.io/bluesky_training/)
 
