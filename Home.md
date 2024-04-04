@@ -23,8 +23,8 @@ training | local files | https://github.com/BCDA-APS/bluesky_training/tree/main/
 1-ID HEXM | dbbluesky1 | https://github.com/APS-1ID-MPE/hexm-bluesky
 1-ID-E | dbbluesky1 | https://github.com/APS-1ID-MPE/ipython-s1id
 2-BM | -- | https://github.com/APS-2BM-MIC/ipython-user2bmb
-2-ID-D (old) | dbbluesky2 | https://github.com/APS-2ID-Velociprobe/ipython-user2idd
 2-ID-D | dbbluesky2 | https://git.aps.anl.gov/2ID/2idd-bluesky
+2-ID-D (Velociprobe) | dbbluesky2 | https://github.com/APS-2ID-Velociprobe/ipython-user2idd
 3-ID-B | dbbluesky1 | https://github.com/APS-3ID-IXN/ipython-s3blue
 3-ID-C | dbbluesky1 | 
 4-ID-Polar | s100idapps | https://github.com/APS-4ID-POLAR/ipython-polar
